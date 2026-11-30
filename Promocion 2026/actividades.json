@@ -11,11 +11,25 @@
     "titulo": "Laboratorio interactivo de Economía",
     "url": "aplicativos/laboratorio-economia.html"
   }
-]
 
 {
   "anio": 2026,
   "categoria": "Geografía",
   "titulo": "Territorio en conflicto — Valle Esperanza",
   "url": "aplicativos/territorio-en-conflicto.html"
+},
+
+{
+  "anio": 2026,
+  "categoria": "Biblioteca inteligente",
+  "titulo": "Territorio en conflicto — NotebookLM",
+  "url": "https://notebook.google.com/notebook/2ff533b8-a09f-469f-813d-219360a06042"
+},
+
+{
+  "anio": 2026,
+  "categoria": "Aplicativos interactivos",
+  "titulo": "Laboratorio interdisciplinario CCSS y DPCC",
+  "url": "aplicativos/territorio-en-conflicto.html"
 }
+] 
