@@ -29,5 +29,18 @@
     "categoria": "Aplicativos interactivos",
     "titulo": "Laboratorio interdisciplinario CCSS y DPCC",
     "url": "aplicativos/territorio-en-conflicto.html"
+  },
+  {
+    "anio": 2026,
+    "categoria": "Biblioteca inteligente",
+    "titulo": "Investigación Histórica: Perú 1990-2000 — NotebookLM",
+    "url": "https://notebook.google.com/notebook/39d0dee4-1599-41c7-998e-a71065de443a"
+  },
+  {
+    "anio": 2026,
+    "categoria": "Aplicativos interactivos",
+    "titulo": "Laboratorio de Investigación Histórica — Perú 1990-2000",
+    "url": "Investigacion%20Historica/index.html"
   }
 ]
+
