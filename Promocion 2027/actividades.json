@@ -1,9 +1,14 @@
-
 [
   {
     "anio": 2026,
     "categoria": "Geografía",
     "titulo": "Expedición geográfica — Capitales de Asia y Oceanía",
     "url": "aplicativos/expedicion-geografica.html"
+  },
+  {
+    "anio": 2026,
+    "categoria": "Economía",
+    "titulo": "Laboratorio interactivo de Economía — El Perú y sus mercados",
+    "url": "aplicativos/laboratorio-economia-4to.html"
   }
 ]
