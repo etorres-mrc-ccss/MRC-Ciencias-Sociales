@@ -1,7 +1,9 @@
 
-{
-  "anio": 2027,
-  "categoria": "Geografía",
-  "titulo": "Expedición geográfica — Capitales de Asia y Oceanía",
-  "url": "aplicativos/expedicion-geografica.html"
-}
+[
+  {
+    "anio": 2026,
+    "categoria": "Geografía",
+    "titulo": "Expedición geográfica — Capitales de Asia y Oceanía",
+    "url": "aplicativos/expedicion-geografica.html"
+  }
+]
